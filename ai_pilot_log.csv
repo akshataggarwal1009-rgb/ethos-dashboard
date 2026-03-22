@@ -1,0 +1,5 @@
+team,ai_pilot_start,calling_mode,notes
+Team A,Oct 2024,ai_assisted,Phase 2. AI-assisted warm transfer only. No full bot.
+Team B,N/A,human_only (control),Held back as control group. No AI calling.
+Team C,Jul 2024,ai_assisted (Jul-Sep) then full_ai_bot (Oct+),Phase 1 pilot. First to test AI. Switched to full bot in Oct.
+Team D,Aug 2024,ai_assisted (Aug-Oct) then full_ai_bot (Nov+),Phase 1 pilot. Added one month after Team C. Switched to full bot in Nov.
